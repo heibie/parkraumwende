@@ -1173,6 +1173,7 @@ antrag_id,datum,art,text,url
 126,2026-10-16,status,Neuer Status: Antwortschreiben (vorher: In Bearbeitung),
 126,2026-10-16,antwort,Antwortschreiben: B 08878 Quartiersgaragen Rappenweg AS.pdf,https://risi.muenchen.de/risi/dokument/v/10068217
 126,2026-11-19,sitzung,BA 15 - Vollgremium,
+126,2026-11-23,status,Neuer Status: Erledigt (vorher: Antwortschreiben),
 127,2026-04-28,gestellt,BA-Antrag,
 127,2026-04-30,status,Neuer Status: Registriert (vorher: Gestellt),
 127,2026-04-30,status,Neuer Status: Zugeleitet (vorher: Registriert),
@@ -1230,6 +1231,7 @@ antrag_id,datum,art,text,url
 133,2026-11-04,status,Neue Bearbeitungsart: laufende Verwaltung (vorher: keine),
 133,2026-11-04,antwort,Antwortschreiben: B 00271 Vorzeitige Einfuehrung des Parklizenzgebietes Mittersendling AS.pdf,https://risi.muenchen.de/risi/dokument/v/10101004
 133,2026-11-05,status,Neuer Status: Erledigt (vorher: Antwortschreiben),
+133,2026-12-07,sitzung,BA 06 - Vollgremium,
 134,2026-07-21,sitzung,Ausschuss für Arbeit und Wirtschaft,
 134,2026-09-22,gestellt,StR-Antrag,
 134,2026-09-22,status,Neuer Status: Registriert (vorher: Gestellt),

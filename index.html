@@ -1441,6 +1441,9 @@
     .ant-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
     .ant-links a { font-size: 0.78rem; color: var(--primary); text-decoration: none; border: 1px solid var(--primary); border-radius: 6px; padding: 4px 10px; }
     .ant-links a:hover { background: var(--primary); color: #fff; }
+    .ant-links .ant-copy { font: inherit; font-size: 0.78rem; color: var(--primary); background: none; border: 1px solid var(--primary); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+    .ant-links .ant-copy:hover, .ant-links .ant-copy.copied { background: var(--primary); color: #fff; }
+    .ant-card { scroll-margin-top: 80px; }
     .ant-timeline { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--border); font-size: 0.78rem; }
     .ant-timeline li { position: relative; padding: 2px 0 6px 8px; }
     .ant-timeline li::before { content: ''; position: absolute; left: -20px; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: var(--border); }
@@ -2352,12 +2355,22 @@ function showTab(name, btn) {
     openDeepLinkedEntry();
   } else if (name === 'bezirke') {
     openDeepLinkedBezirk();
+  } else if (name === 'antraege') {
+    openDeepLinkedAntrag();
   }
 }
 
 window.addEventListener('hashchange', () => {
   const valid = ['karte', 'innenstadt', 'parklizenz', 'parkseiten', 'bezirke', 'statistiken', 'antraege'];
-  const hash = location.hash.replace('#', '');
+  let hash = location.hash.replace('#', '');
+  const m = hash.match(/^antrag-(\d+)$/);
+  if (m && history.replaceState) {
+    const url = new URL(location.href);
+    url.searchParams.set('antrag', m[1]);
+    url.hash = 'antraege';
+    history.replaceState(null, '', url);
+    hash = 'antraege';
+  }
   if (valid.includes(hash)) showTab(hash);
 });
 
@@ -3446,6 +3459,16 @@ function showMsg(text, cls) {
 // ══════════════════════════════════════════════
 // INIT
 // ══════════════════════════════════════════════
+// Alte Deeplink-Form #antrag-<id> auf ?antrag=<id>#antraege umschreiben
+{
+  const m = location.hash.match(/^#antrag-(\d+)$/);
+  if (m && history.replaceState) {
+    const url = new URL(location.href);
+    url.searchParams.set('antrag', m[1]);
+    url.hash = 'antraege';
+    history.replaceState(null, '', url);
+  }
+}
 {
   const valid = ['karte', 'innenstadt', 'parklizenz', 'parkseiten', 'bezirke', 'statistiken', 'antraege'];
   const hash  = location.hash.replace('#', '');
@@ -5219,11 +5242,49 @@ async function initAntraege() {
       antSaveReview();
       return;
     }
+    const copy = e.target.closest('.ant-copy');
+    if (copy) { copyAntragLink(copy); return; }
     if (e.target.closest('a')) return;
     const head = e.target.closest('.ant-head');
     if (head) toggleAntrag(head.parentElement);
   });
   renderAntraege();
+  openDeepLinkedAntrag();
+}
+
+// Deeplink auf einen einzelnen Antrag: ?antrag=<id>#antraege (id = stabile Spalte id in antraege.csv)
+function antragUrl(id) {
+  const url = new URL(location.origin + location.pathname);
+  url.searchParams.set('antrag', id);
+  url.hash = 'antraege';
+  return url;
+}
+
+function openDeepLinkedAntrag() {
+  const id = new URLSearchParams(location.search).get('antrag');
+  if (!id || !antraege.some(d => String(d.id) === id)) return;
+  let card = document.getElementById('antrag-' + id);
+  if (!card) {
+    // durch Filter/Suche ausgeblendet → Filter zurücksetzen
+    ['ant-q', 'ant-f-gremium', 'ant-f-ba', 'ant-f-fraktion', 'ant-f-thema', 'ant-f-ergebnis', 'ant-f-richtung']
+      .forEach(f => { document.getElementById(f).value = ''; });
+    renderAntraege();
+    card = document.getElementById('antrag-' + id);
+    if (!card) return;
+  }
+  if (!card.classList.contains('open')) toggleAntrag(card);
+  requestAnimationFrame(() => card.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+}
+
+function copyAntragLink(btn) {
+  const url = antragUrl(btn.dataset.id).toString();
+  const done = () => {
+    btn.textContent = '✓ Kopiert!';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = '🔗 Link kopieren'; btn.classList.remove('copied'); }, 2200);
+  };
+  if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => prompt('Link zum Antrag:', url));
+  else prompt('Link zum Antrag:', url);
 }
 
 function renderAntraege() {
@@ -5304,6 +5365,14 @@ const ANT_TL_SKIP = /Status: (Registriert|Zugeleitet) /;
 
 function toggleAntrag(card) {
   const open = card.classList.toggle('open');
+  if (history.replaceState) {
+    const url = new URL(location.href);
+    const id = card.id.replace('antrag-', '');
+    if (open) url.searchParams.set('antrag', id);
+    else if (url.searchParams.get('antrag') === id) url.searchParams.delete('antrag');
+    url.hash = 'antraege';
+    history.replaceState(null, '', url);
+  }
   const existing = card.querySelector('.ant-detail');
   if (existing) { existing.hidden = !open; return; }
   const d = antraege.find(a => 'antrag-' + a.id === card.id);
@@ -5329,6 +5398,7 @@ function toggleAntrag(card) {
     <div class="ant-links">
       <a href="${esc(d.ris_url)}" target="_blank" rel="noopener">Im RIS ansehen ↗</a>
       ${d.antwort_url ? `<a href="${esc(d.antwort_url)}" target="_blank" rel="noopener">Antwort / Beschluss (PDF) ↗</a>` : ''}
+      <button type="button" class="ant-copy" data-id="${esc(d.id)}">🔗 Link kopieren</button>
     </div>
   </div>`);
 }

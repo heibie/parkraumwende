@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-30 04:02:01",
+    "timestamp": "2026-11-30 05:02:01",
     "frei_gesamt": 2970,
     "belegt_gesamt": 779,
     "kap_gesamt": 3749,
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 157,
+            "frei": 154,
             "kap": 193,
             "aktiv": true
         },
@@ -152,7 +152,7 @@
             "sn": "401004",
             "ph": "P24",
             "parkhaus": "PH Hauptbahnhof Süd",
-            "frei": 177,
+            "frei": 179,
             "kap": 197,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 86,
+            "frei": 88,
             "kap": 102,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 300,
+            "frei": 299,
             "kap": 389,
             "aktiv": true
         },

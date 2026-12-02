@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-02 05:02:02",
-    "frei_gesamt": 2402,
-    "belegt_gesamt": 1283,
+    "timestamp": "2026-12-02 06:02:01",
+    "frei_gesamt": 2397,
+    "belegt_gesamt": 1288,
     "kap_gesamt": 3685,
     "parkhaeuser": [
         {
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 349,
+            "frei": 348,
             "kap": 393,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 261,
+            "frei": 260,
             "kap": 357,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 166,
+            "frei": 163,
             "kap": 193,
             "aktiv": true
         },

@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-03 02:02:01",
-    "frei_gesamt": 2469,
-    "belegt_gesamt": 1256,
+    "timestamp": "2026-12-03 03:02:02",
+    "frei_gesamt": 2468,
+    "belegt_gesamt": 1257,
     "kap_gesamt": 3725,
     "parkhaeuser": [
         {
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 189,
+            "frei": 188,
             "kap": 225,
             "aktiv": true
         },

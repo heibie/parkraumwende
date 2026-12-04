@@ -1326,6 +1326,8 @@ antrag_id,datum,art,text,url
 152,2026-10-28,status,Neuer Status: Registriert (vorher: Gestellt),
 152,2026-10-28,status,Neuer Status: Zugeleitet (vorher: Registriert),
 152,2026-10-28,status,Neuer Status: In Bearbeitung (vorher: Zugeleitet),
+152,2026-12-02,status,Neue Bearbeitungsart: Beschluss (vorher: keine),
+152,2026-12-02,status,Neuer Status: Sitzungsvorlage (vorher: In Bearbeitung),
 153,2026-10-29,gestellt,BV-Empfehlung,
 153,2026-11-04,status,Neuer Status: Registriert (vorher: Gestellt),
 153,2026-11-04,status,Neuer Status: Zugeleitet (vorher: Registriert),

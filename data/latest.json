@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-05 03:02:01",
-    "frei_gesamt": 2396,
-    "belegt_gesamt": 1402,
+    "timestamp": "2026-12-05 04:02:01",
+    "frei_gesamt": 2399,
+    "belegt_gesamt": 1399,
     "kap_gesamt": 3798,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 236,
+            "frei": 237,
             "kap": 357,
             "aktiv": true
         },
@@ -152,7 +152,7 @@
             "sn": "401004",
             "ph": "P24",
             "parkhaus": "PH Hauptbahnhof Süd",
-            "frei": 45,
+            "frei": 44,
             "kap": 197,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 366,
+            "frei": 367,
             "kap": 433,
             "aktiv": true
         },
@@ -168,7 +168,7 @@
             "sn": "401055",
             "ph": "P6",
             "parkhaus": "Parkhaus Schrannenhalle",
-            "frei": 134,
+            "frei": 135,
             "kap": 160,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 322,
+            "frei": 323,
             "kap": 389,
             "aktiv": true
         },

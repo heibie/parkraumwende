@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-06 07:02:01",
-    "frei_gesamt": 2558,
-    "belegt_gesamt": 1200,
+    "timestamp": "2026-12-06 08:02:01",
+    "frei_gesamt": 2567,
+    "belegt_gesamt": 1191,
     "kap_gesamt": 3758,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 308,
+            "frei": 307,
             "kap": 323,
             "aktiv": true
         },
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 344,
+            "frei": 343,
             "kap": 403,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 225,
+            "frei": 229,
             "kap": 526,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 135,
+            "frei": 134,
             "kap": 195,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 328,
+            "frei": 335,
             "kap": 393,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 329,
+            "frei": 330,
             "kap": 404,
             "aktiv": true
         },

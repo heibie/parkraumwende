@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-07 03:02:01",
-    "frei_gesamt": 2612,
-    "belegt_gesamt": 1128,
+    "timestamp": "2026-12-07 04:02:01",
+    "frei_gesamt": 2613,
+    "belegt_gesamt": 1127,
     "kap_gesamt": 3740,
     "parkhaeuser": [
         {
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 80,
+            "frei": 81,
             "kap": 102,
             "aktiv": true
         },

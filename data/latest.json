@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-07 02:02:01",
-    "frei_gesamt": 2611,
-    "belegt_gesamt": 1129,
+    "timestamp": "2026-12-07 03:02:01",
+    "frei_gesamt": 2612,
+    "belegt_gesamt": 1128,
     "kap_gesamt": 3740,
     "parkhaeuser": [
         {
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 155,
+            "frei": 156,
             "kap": 193,
             "aktiv": true
         },

@@ -1395,6 +1395,7 @@ antrag_id,datum,art,text,url
 169,2026-11-18,gestellt,BA-Antrag,
 169,2026-11-27,status,Neuer Status: Registriert (vorher: Gestellt),
 169,2026-11-27,status,Neuer Status: Zugeleitet (vorher: Registriert),
+169,2026-11-30,status,Neuer Status: In Bearbeitung (vorher: Zugeleitet),
 170,2022-01-18,gestellt,BA-Antrag,
 170,2022-01-24,status,Neuer Status: Registriert (vorher: Gestellt),
 170,2022-01-24,status,Neuer Status: Zugeleitet (vorher: Registriert),

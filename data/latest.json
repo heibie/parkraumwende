@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-07 01:02:01",
-    "frei_gesamt": 2607,
-    "belegt_gesamt": 1133,
+    "timestamp": "2026-12-07 02:02:01",
+    "frei_gesamt": 2611,
+    "belegt_gesamt": 1129,
     "kap_gesamt": 3740,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 316,
+            "frei": 318,
             "kap": 323,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 154,
+            "frei": 155,
             "kap": 193,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 79,
+            "frei": 80,
             "kap": 102,
             "aktiv": true
         },

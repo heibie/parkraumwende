@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-07 14:02:01",
-    "frei_gesamt": 543,
-    "belegt_gesamt": 2923,
-    "kap_gesamt": 3466,
+    "timestamp": "2026-12-07 15:02:02",
+    "frei_gesamt": 622,
+    "belegt_gesamt": 2994,
+    "kap_gesamt": 3616,
     "parkhaeuser": [
         {
             "sn": "106501",
@@ -16,7 +16,7 @@
             "sn": "106504",
             "ph": "P18",
             "parkhaus": "City-Parkhaus am Färbergraben",
-            "frei": 0,
+            "frei": 26,
             "kap": 350,
             "aktiv": true
         },
@@ -56,9 +56,9 @@
             "sn": "106509",
             "ph": "P22",
             "parkhaus": "Parkgarage Böhringer",
-            "frei": 2,
+            "frei": 0,
             "kap": 150,
-            "aktiv": false
+            "aktiv": true
         },
         {
             "sn": "106513",
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 14,
+            "frei": 33,
             "kap": 401,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 7,
+            "frei": 5,
             "kap": 193,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 63,
+            "frei": 71,
             "kap": 195,
             "aktiv": true
         },
@@ -152,7 +152,7 @@
             "sn": "401004",
             "ph": "P24",
             "parkhaus": "PH Hauptbahnhof Süd",
-            "frei": 63,
+            "frei": 60,
             "kap": 197,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 1,
+            "frei": 9,
             "kap": 383,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 0,
+            "frei": 23,
             "kap": 289,
             "aktiv": true
         },

@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-08 01:02:02",
-    "frei_gesamt": 2589,
-    "belegt_gesamt": 488,
+    "timestamp": "2026-12-08 02:02:01",
+    "frei_gesamt": 2592,
+    "belegt_gesamt": 485,
     "kap_gesamt": 3077,
     "parkhaeuser": [
         {
@@ -56,7 +56,7 @@
             "sn": "106509",
             "ph": "P22",
             "parkhaus": "Parkgarage Böhringer",
-            "frei": 106,
+            "frei": 107,
             "kap": 150,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 326,
+            "frei": 327,
             "kap": 373,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 201,
+            "frei": 202,
             "kap": 289,
             "aktiv": true
         },

@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-08 04:02:01",
-    "frei_gesamt": 2593,
-    "belegt_gesamt": 484,
+    "timestamp": "2026-12-08 05:02:01",
+    "frei_gesamt": 2589,
+    "belegt_gesamt": 488,
     "kap_gesamt": 3077,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 293,
+            "frei": 292,
             "kap": 357,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 188,
+            "frei": 186,
             "kap": 195,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 202,
+            "frei": 201,
             "kap": 289,
             "aktiv": true
         },

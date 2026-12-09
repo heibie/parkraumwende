@@ -1404,3 +1404,6 @@ antrag_id,datum,art,text,url
 170,2022-05-17,antwort,Antwortschreiben: Antwortschreiben zu B 03484 vom 09.05.2022.pdf,https://risi.muenchen.de/risi/dokument/v/7173787
 170,2022-06-29,sitzung,BA 02 - Vollgremium,
 170,2022-10-11,status,Neuer Status: Erledigt (vorher: Antwortschreiben),
+171,2026-11-12,gestellt,BA-Antrag,
+171,2026-12-08,status,Neuer Status: Registriert (vorher: Gestellt),
+171,2026-12-08,status,Neuer Status: Zugeleitet (vorher: Registriert),

@@ -742,6 +742,9 @@
     .parklizenz-body .detail-panel { display: none; }
     .parklizenz-body.detail-open .detail-panel { display: flex; }
     #map-parklizenz { height: 100%; }
+    /* Hintergrundkarte stark ausgrauen, damit Stadtumgriff + Lizenzgebiete hervortreten
+       (gleiche Werte in embed-parklizenz.html) */
+    #map-parklizenz .leaflet-tile-pane { filter: grayscale(1) contrast(0.55) brightness(1.25); }
     .plz-legend {
       display: flex; gap: 16px; align-items: center;
       padding: 6px 12px;

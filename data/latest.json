@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-09 06:02:01",
-    "frei_gesamt": 2560,
-    "belegt_gesamt": 507,
-    "kap_gesamt": 3067,
+    "timestamp": "2026-12-09 07:02:01",
+    "frei_gesamt": 2414,
+    "belegt_gesamt": 508,
+    "kap_gesamt": 2922,
     "parkhaeuser": [
         {
             "sn": "106501",
@@ -16,7 +16,7 @@
             "sn": "106504",
             "ph": "P18",
             "parkhaus": "City-Parkhaus am Färbergraben",
-            "frei": 347,
+            "frei": 343,
             "kap": 350,
             "aktiv": true
         },
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 310,
+            "frei": 296,
             "kap": 323,
             "aktiv": true
         },
@@ -58,7 +58,7 @@
             "parkhaus": "Parkgarage Böhringer",
             "frei": 109,
             "kap": 150,
-            "aktiv": true
+            "aktiv": false
         },
         {
             "sn": "106513",
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 351,
+            "frei": 339,
             "kap": 396,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 286,
+            "frei": 280,
             "kap": 357,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 158,
+            "frei": 156,
             "kap": 193,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 328,
+            "frei": 325,
             "kap": 373,
             "aktiv": true
         },
@@ -184,8 +184,8 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 220,
-            "kap": 284,
+            "frei": 224,
+            "kap": 289,
             "aktiv": true
         },
         {

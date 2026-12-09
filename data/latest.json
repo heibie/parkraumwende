@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-09 02:02:01",
-    "frei_gesamt": 2569,
-    "belegt_gesamt": 498,
+    "timestamp": "2026-12-09 03:02:01",
+    "frei_gesamt": 2567,
+    "belegt_gesamt": 500,
     "kap_gesamt": 3067,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 288,
+            "frei": 287,
             "kap": 357,
             "aktiv": true
         },
@@ -152,7 +152,7 @@
             "sn": "401004",
             "ph": "P24",
             "parkhaus": "PH Hauptbahnhof Süd",
-            "frei": 110,
+            "frei": 109,
             "kap": 197,
             "aktiv": true
         },

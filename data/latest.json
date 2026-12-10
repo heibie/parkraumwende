@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-10 04:02:01",
-    "frei_gesamt": 2542,
-    "belegt_gesamt": 1056,
+    "timestamp": "2026-12-10 05:02:01",
+    "frei_gesamt": 2540,
+    "belegt_gesamt": 1058,
     "kap_gesamt": 3598,
     "parkhaeuser": [
         {
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 150,
+            "frei": 149,
             "kap": 195,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 228,
+            "frei": 227,
             "kap": 289,
             "aktiv": true
         },

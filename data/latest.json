@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-10 02:02:01",
-    "frei_gesamt": 2539,
-    "belegt_gesamt": 1059,
+    "timestamp": "2026-12-10 03:02:01",
+    "frei_gesamt": 2542,
+    "belegt_gesamt": 1056,
     "kap_gesamt": 3598,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 284,
+            "frei": 285,
             "kap": 357,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 314,
+            "frei": 316,
             "kap": 373,
             "aktiv": true
         },

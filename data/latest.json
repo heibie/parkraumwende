@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-11 04:02:01",
-    "frei_gesamt": 2495,
-    "belegt_gesamt": 1130,
+    "timestamp": "2026-12-11 05:02:01",
+    "frei_gesamt": 2494,
+    "belegt_gesamt": 1131,
     "kap_gesamt": 3625,
     "parkhaeuser": [
         {
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 227,
+            "frei": 226,
             "kap": 319,
             "aktiv": true
         },

@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-11 03:02:01",
-    "frei_gesamt": 2489,
-    "belegt_gesamt": 1136,
+    "timestamp": "2026-12-11 04:02:01",
+    "frei_gesamt": 2495,
+    "belegt_gesamt": 1130,
     "kap_gesamt": 3625,
     "parkhaeuser": [
         {
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 316,
+            "frei": 317,
             "kap": 373,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 222,
+            "frei": 227,
             "kap": 319,
             "aktiv": true
         },

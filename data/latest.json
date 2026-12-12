@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-12 16:02:00",
-    "frei_gesamt": 456,
-    "belegt_gesamt": 3240,
-    "kap_gesamt": 3696,
+    "timestamp": "2026-12-12 17:02:01",
+    "frei_gesamt": 533,
+    "belegt_gesamt": 3168,
+    "kap_gesamt": 3701,
     "parkhaeuser": [
         {
             "sn": "106501",
@@ -16,7 +16,7 @@
             "sn": "106504",
             "ph": "P18",
             "parkhaus": "City-Parkhaus am Färbergraben",
-            "frei": 0,
+            "frei": 32,
             "kap": 350,
             "aktiv": true
         },
@@ -80,15 +80,15 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 4,
-            "kap": 398,
+            "frei": 8,
+            "kap": 403,
             "aktiv": true
         },
         {
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 0,
+            "frei": 11,
             "kap": 357,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 7,
+            "frei": 12,
             "kap": 193,
             "aktiv": true
         },
@@ -152,7 +152,7 @@
             "sn": "401004",
             "ph": "P24",
             "parkhaus": "PH Hauptbahnhof Süd",
-            "frei": 96,
+            "frei": 90,
             "kap": 197,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 0,
+            "frei": 3,
             "kap": 446,
             "aktiv": true
         },
@@ -168,7 +168,7 @@
             "sn": "401055",
             "ph": "P6",
             "parkhaus": "Parkhaus Schrannenhalle",
-            "frei": 1,
+            "frei": 0,
             "kap": 160,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 3,
+            "frei": 10,
             "kap": 102,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 7,
+            "frei": 29,
             "kap": 399,
             "aktiv": true
         },

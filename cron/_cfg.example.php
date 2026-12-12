@@ -14,4 +14,9 @@ $cfg = [
         // GitHub-Repo im Format owner/repo
         'repo'  => 'heibie/parkraumwende',
     ],
+    'mail' => [
+        // Empfänger der Benachrichtigung bei neuen Issues (Antrags-Tracker, Quellen-Check).
+        // GitHub selbst benachrichtigt nicht, weil der PAT die Issues im eigenen Namen anlegt.
+        'to' => 'DEINE_ADRESSE_HIER',
+    ],
 ];

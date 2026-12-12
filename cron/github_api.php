@@ -148,5 +148,14 @@ function github_create_issue(string $title, string $body, string $token, string 
     if ($res['code'] !== 201) {
         throw new RuntimeException("GitHub POST issue fehlgeschlagen (HTTP {$res['code']}): {$res['body']}");
     }
-    return json_decode($res['body'], true);
+    $issue = json_decode($res['body'], true);
+    // Die Issues legt der PAT im Namen von heibie an – über eigene Aktionen schickt GitHub keine
+    // Benachrichtigung. Deshalb selbst eine Mail schicken (wie submit.php bei Parkkarten-Meldungen).
+    // Empfänger aus cron/_cfg.php ($cfg['mail']['to']); fehlt er, keine Mail.
+    global $cfg;
+    $to = $cfg['mail']['to'] ?? '';
+    if ($to) @mail($to, '=?UTF-8?B?' . base64_encode('[parkraumwende] ' . $title) . '?=',
+        ($issue['html_url'] ?? '') . "\n\n" . $body,
+        "From: noreply@data.parkraumwende.de\r\nContent-Type: text/plain; charset=UTF-8");
+    return $issue;
 }

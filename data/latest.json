@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-13 04:02:01",
-    "frei_gesamt": 2948,
-    "belegt_gesamt": 855,
+    "timestamp": "2026-12-13 05:02:01",
+    "frei_gesamt": 2954,
+    "belegt_gesamt": 849,
     "kap_gesamt": 3803,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 309,
+            "frei": 310,
             "kap": 323,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 296,
+            "frei": 300,
             "kap": 357,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 166,
+            "frei": 167,
             "kap": 193,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 129,
+            "frei": 128,
             "kap": 245,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 301,
+            "frei": 302,
             "kap": 399,
             "aktiv": true
         },

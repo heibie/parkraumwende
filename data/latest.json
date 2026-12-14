@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-14 02:02:01",
+    "timestamp": "2026-12-14 03:02:01",
     "frei_gesamt": 2947,
     "belegt_gesamt": 838,
     "kap_gesamt": 3785,
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 322,
+            "frei": 323,
             "kap": 323,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 304,
+            "frei": 303,
             "kap": 357,
             "aktiv": true
         },

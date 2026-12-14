@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-14 01:02:02",
-    "frei_gesamt": 2945,
-    "belegt_gesamt": 840,
+    "timestamp": "2026-12-14 02:02:01",
+    "frei_gesamt": 2947,
+    "belegt_gesamt": 838,
     "kap_gesamt": 3785,
     "parkhaeuser": [
         {
@@ -56,7 +56,7 @@
             "sn": "106509",
             "ph": "P22",
             "parkhaus": "Parkgarage Böhringer",
-            "frei": 149,
+            "frei": 150,
             "kap": 150,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 349,
+            "frei": 350,
             "kap": 393,
             "aktiv": true
         },

@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-15 01:02:01",
-    "frei_gesamt": 2626,
-    "belegt_gesamt": 1039,
+    "timestamp": "2026-12-15 02:02:02",
+    "frei_gesamt": 2618,
+    "belegt_gesamt": 1047,
     "kap_gesamt": 3665,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 323,
+            "frei": 312,
             "kap": 323,
             "aktiv": true
         },
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 329,
+            "frei": 330,
             "kap": 403,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 295,
+            "frei": 296,
             "kap": 357,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 163,
+            "frei": 164,
             "kap": 193,
             "aktiv": true
         },

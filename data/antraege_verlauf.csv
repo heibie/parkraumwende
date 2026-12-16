@@ -1411,5 +1411,6 @@ antrag_id,datum,art,text,url
 171,2026-11-12,gestellt,BA-Antrag,
 171,2026-12-08,status,Neuer Status: Registriert (vorher: Gestellt),
 171,2026-12-08,status,Neuer Status: Zugeleitet (vorher: Registriert),
+171,2026-12-10,status,Neuer Status: In Bearbeitung (vorher: Zugeleitet),
 172,2026-12-09,gestellt,StR-Antrag,
 172,2026-12-09,status,Neuer Status: Registriert (vorher: Gestellt),

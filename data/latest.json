@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-17 02:02:01",
-    "frei_gesamt": 2646,
-    "belegt_gesamt": 710,
+    "timestamp": "2026-12-17 03:02:01",
+    "frei_gesamt": 2656,
+    "belegt_gesamt": 700,
     "kap_gesamt": 3356,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 277,
+            "frei": 279,
             "kap": 357,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 247,
+            "frei": 250,
             "kap": 526,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 198,
+            "frei": 199,
             "kap": 245,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 80,
+            "frei": 84,
             "kap": 102,
             "aktiv": true
         },

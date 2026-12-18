@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-18 05:02:01",
-    "frei_gesamt": 2928,
-    "belegt_gesamt": 834,
+    "timestamp": "2026-12-18 06:02:01",
+    "frei_gesamt": 2930,
+    "belegt_gesamt": 832,
     "kap_gesamt": 3762,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 363,
+            "frei": 364,
             "kap": 377,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 283,
+            "frei": 282,
             "kap": 357,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 221,
+            "frei": 220,
             "kap": 526,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 157,
+            "frei": 158,
             "kap": 245,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 330,
+            "frei": 332,
             "kap": 373,
             "aktiv": true
         },

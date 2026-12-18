@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-18 02:02:01",
-    "frei_gesamt": 2916,
-    "belegt_gesamt": 846,
+    "timestamp": "2026-12-18 03:02:01",
+    "frei_gesamt": 2924,
+    "belegt_gesamt": 838,
     "kap_gesamt": 3762,
     "parkhaeuser": [
         {
@@ -56,7 +56,7 @@
             "sn": "106509",
             "ph": "P22",
             "parkhaus": "Parkgarage Böhringer",
-            "frei": 116,
+            "frei": 118,
             "kap": 150,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 281,
+            "frei": 282,
             "kap": 357,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 73,
+            "frei": 76,
             "kap": 102,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 294,
+            "frei": 296,
             "kap": 349,
             "aktiv": true
         },

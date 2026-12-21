@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-21 02:02:01",
-    "frei_gesamt": 2766,
-    "belegt_gesamt": 1057,
+    "timestamp": "2026-12-21 03:02:01",
+    "frei_gesamt": 2771,
+    "belegt_gesamt": 1052,
     "kap_gesamt": 3823,
     "parkhaeuser": [
         {
@@ -56,7 +56,7 @@
             "sn": "106509",
             "ph": "P22",
             "parkhaus": "Parkgarage Böhringer",
-            "frei": 147,
+            "frei": 148,
             "kap": 150,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 205,
+            "frei": 207,
             "kap": 245,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 361,
+            "frei": 362,
             "kap": 393,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 83,
+            "frei": 84,
             "kap": 106,
             "aktiv": true
         },

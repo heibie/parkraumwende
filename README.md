@@ -179,6 +179,25 @@ und wann sie zuletzt geprüft wurde, steht jetzt strukturiert in `data/source-re
 Datenquelle hinzufügen → Eintrag in `data/source-registry.json` ergänzen (Kategorie, `used_in`, `original_source`,
 `turnus`, `check.method`).
 
+### Geodaten aktualisieren (Parkseiten, Parklizenzgebiete-Polygone)
+
+Beide Dateien sind 1:1-Kopien der Portal-CSV. Der Wochen-Check legt ein Issue an, wenn das Portal abweicht.
+
+1. CSV per WFS laden und nach `data/` kopieren (gleiches Format, FID-Spalte wird vom Geoserver je Export neu vergeben):
+   `https://geoportal.muenchen.de/geoserver/mor_wfs/ows?service=WFS&version=1.0.0&request=GetFeature&outputFormat=csv&typeName=mor_wfs:ruhver_parkseiten_line`
+   bzw. `…&typeName=mor_wfs:ruhver_prm_gebiete_poly`
+2. Bei neuen Polygonen: `node scripts/update-unbewirtschaftet.js` (Abhängigkeiten in `scripts/`), gibt km² und Prozent aus.
+3. Hartcodierte Zahlen nachziehen: `index.html` (Stats-Bar „Stadtfläche unbewirtschaftet“ + Legende), `embed-parklizenz.html`
+   (Legende), `content/parklizenz.md` (Anzahl Gebiete), Abschnitt „Geodaten-Tabs“ oben, `data/datapackage.json`
+   (`description`, `temporalCoverage`).
+4. `data/source-status.json`: bei beiden Quellen `local_updated` auf das Datum setzen, Status `ok` und `portal_hash`
+   (liefert `check_ckan()` aus `scripts/check_sources.py`). Sonst zeigt `quellen.html` weiter das alte Datum und „geändert“.
+5. Lokal (MAMP) gegen live vergleichen, dann committen und pushen.
+
+Neue Gebiete haben in `parklizenzgebiete.csv` (Stellplätze/Parkausweise, Stand 2022) keine Zahlen. Sie erscheinen auf der
+Karte ohne Quotient und im Diagramm „Überbuchung nach Lizenzgebiet“ als graue „keine Daten“-Balken. Die Embed-Version
+dieses Diagramms zeigt Gebiete ohne Zahlen nicht.
+
 **Änderungscheck:** `python3 scripts/check_sources.py` prüft alle Quellen aus der Registry und schreibt das
 Ergebnis nach `data/source-status.json` (von `quellen.html` per `fetch()` geladen). Zwei Methoden:
 - `ckan` – fragt die CKAN-API von opendata.muenchen.de ab. Bei Quellen mit `"compare": "csv"` in der Registry

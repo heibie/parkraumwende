@@ -1613,7 +1613,7 @@
       <div class="stat"><span class="stat-label">Keine Daten vorhanden</span><span class="stat-value" id="plz-stat-keinedaten">–</span></div>
       <div class="stat"><span class="stat-label">Stellplätze gesamt</span><span class="stat-value" id="plz-stat-plaetze">–</span></div>
       <div class="stat"><span class="stat-label">Ausweise gesamt</span><span class="stat-value" id="plz-stat-ausweise">–</span></div>
-      <div class="stat"><span class="stat-label">Stadtfläche unbewirtschaftet</span><span class="stat-value" style="color:var(--red)">88 %</span></div>
+      <div class="stat"><span class="stat-label">Stadtfläche unbewirtschaftet</span><span class="stat-value" style="color:var(--red)">87 %</span></div>
       <button class="embed-btn" onclick="showMapEmbed('parklizenz')" style="margin-left:auto;flex-shrink:0">⟨/⟩ Einbetten</button>
       <div class="editorial-box" id="editorial-parklizenz"></div>
     </div>
@@ -1638,7 +1638,7 @@
       </div>
       <div class="plz-legend-item"><div class="plz-legend-dot grau"></div>Keine Daten vorhanden</div>
       <div style="width:1px;background:var(--border);align-self:stretch;margin:0 4px"></div>
-      <div class="plz-legend-item"><div class="plz-legend-dot orange"></div>Nicht bewirtschaftet (88 % der Stadtfläche · 272 km²)</div>
+      <div class="plz-legend-item"><div class="plz-legend-dot orange"></div>Nicht bewirtschaftet (87 % der Stadtfläche · 270 km²)</div>
     </div>
   </div>
 </div>
@@ -3530,7 +3530,7 @@ async function initParklizenz() {
     if (r['Lizenzgebiet']) lizenzByName[r['Lizenzgebiet']] = r;
   });
 
-  // Stats – über alle Gebiete der Geodaten-Liste (82), nicht nur die mit
+  // Stats – über alle Gebiete der Geodaten-Liste (84), nicht nur die mit
   // 2022er-Zahlen, damit "Gebiete gesamt" zur Karte passt. Gleiche
   // hasData/overbook-Kriterien wie im Render-Loop weiter unten.
   let gesamt = 0, ueberlastet = 0, ueberbucht = 0, ok = 0, keineDaten = 0, plaetzeSum = 0, ausweisenSum = 0;

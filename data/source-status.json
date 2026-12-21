@@ -17,20 +17,24 @@
             "local_updated": null
         },
         "parkseiten": {
-            "status": "changed",
-            "source_modified": "2026-12-17T06:45:13.509347",
-            "detail": "Quelle wurde seit letzter Prüfung aktualisiert (laut resource last_modified/created).",
+            "status": "ok",
+            "portal_hash": "026eab6b633d7eb3ccca077753df65305aa8ec0f",
+            "portal_rows": 14376,
+            "local_rows": 14376,
+            "detail": "Portal-Daten inhaltlich identisch mit unserer Kopie (14376 Zeilen).",
             "method": "ckan",
             "checked_at": "2026-12-18T00:00:01+01:00",
-            "local_updated": "2026-07-29"
+            "local_updated": "2026-12-21"
         },
         "parklizenzgebiete-geo": {
-            "status": "changed",
-            "source_modified": "2026-12-17T06:45:13.875672",
-            "detail": "Quelle wurde seit letzter Prüfung aktualisiert (laut resource last_modified/created).",
+            "status": "ok",
+            "portal_hash": "2398ba67efe9ebc5edc3aa2fe42885a8d2650e83",
+            "portal_rows": 84,
+            "local_rows": 84,
+            "detail": "Portal-Daten inhaltlich identisch mit unserer Kopie (84 Zeilen).",
             "method": "ckan",
             "checked_at": "2026-12-18T00:00:01+01:00",
-            "local_updated": "2026-07-29"
+            "local_updated": "2026-12-21"
         },
         "parklizenzgebiete": {
             "status": "manual",

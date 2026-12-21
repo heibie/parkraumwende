@@ -502,7 +502,7 @@
       "path": "ruhver_prm_gebiete_poly.csv",
       "title": "Parklizenzgebiete München – Geodaten (Polygone)",
       "description": "Umgriffe aller Parklizenzgebiete in München als WKT-Polygone im Koordinatensystem UTM Zone 32N (EPSG:25832). Enthält Name, Status, Eröffnungsdatum, Überwachungsart und Link zur Einzelübersicht.",
-      "temporalCoverage": "2026-05-27",
+      "temporalCoverage": "2026-12-21",
       "mediatype": "text/csv",
       "encoding": "UTF-8",
       "sources": [
@@ -526,8 +526,8 @@
       "name": "parkseiten",
       "path": "ruhver_parkseiten_line.csv",
       "title": "Parkseiten München – regulierte Parkstreifen",
-      "description": "Alle regulierten Parkstreifen in München als Liniengeometrien (WKT, UTM Zone 32N / EPSG:25832). 13.244 Segmente in 16 Regelgruppen mit insgesamt 100.432 erfassten Stellplätzen.",
-      "temporalCoverage": "2026-05-27",
+      "description": "Alle regulierten Parkstreifen in München als Liniengeometrien (WKT, UTM Zone 32N / EPSG:25832). 14.371 Segmente in 18 Regelgruppen mit insgesamt 103.997 erfassten Stellplätzen.",
+      "temporalCoverage": "2026-12-21",
       "mediatype": "text/csv",
       "encoding": "UTF-8",
       "sources": [

@@ -79,14 +79,14 @@ Beide Tabs zeigen Geodaten des OpenData-Portals der LHM. Die Koordinaten liegen 
 - Zahl im Polygon = Quotient (z. B. „1,76“); Detail-Panel zeigt „Quotient“ + „x Parkausweise auf 100 Stellplätze“ sowie die absolute Überbuchung
 - Der Quotient ist eine eigene Ableitung (kein amtlicher Wert) und zeigt den rechnerischen Anspruch, nicht die tatsächliche Belegung (nicht alle Ausweisinhaber parken gleichzeitig, bis zu 3 Kfz pro Ausweis).
 - Diagramm „Überbuchung nach Lizenzgebiet“ (Statistiken + `embed.html?chart=lizenzgebiete`): Umschalter Quotient (Standard) / Differenz absolut, Referenzlinie bei 1,0. Embed startet mit `&mode=diff` in der Differenz-Ansicht.
-- **Unbewirtschaftete Fläche**: `data/muenchen_unbewirtschaftet.geojson` — vorberechnete Differenzfläche (München gesamt minus Lizenzgebiete, 88 % der Stadtfläche / 273 km²). Neu generieren mit `node scripts/berechne_unbewirtschaftet.js` nach Aktualisierung der Polygon-CSV.
+- **Unbewirtschaftete Fläche**: `data/muenchen_unbewirtschaftet.geojson` — vorberechnete Differenzfläche (München gesamt minus Lizenzgebiete, 87 % der Stadtfläche / 270 km², Stand 12/2026). Neu generieren mit `node scripts/update-unbewirtschaftet.js` nach Aktualisierung der Polygon-CSV.
 - Klick auf Polygon → Detail-Panel (rechts)
 - Infoleiste: `content/parklizenz.md`
 - Quelle: [opendata.muenchen.de](https://opendata.muenchen.de/dataset/opendata_ruhver_prm_gebiete_poly), laufend aktualisiert
 
 ### Parkseiten (`#parkseiten`)
 
-- **Linien** aus `data/ruhver_parkseiten_line.csv` — 13.244 Segmente, 16 Regelgruppen, 100.432 Stellplätze
+- **Linien** aus `data/ruhver_parkseiten_line.csv` — 14.371 Segmente, 18 Regelgruppen, 103.997 Stellplätze (Stand 12/2026)
 - Filter-Sidebar links: Regelgruppen ein-/ausblenden
 - Klick auf Linie → Detail-Panel (rechts)
 - Infoleiste: `content/parkseiten.md`

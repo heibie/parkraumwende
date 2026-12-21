@@ -181,11 +181,14 @@ Datenquelle hinzufügen → Eintrag in `data/source-registry.json` ergänzen (Ka
 
 **Änderungscheck:** `python3 scripts/check_sources.py` prüft alle Quellen aus der Registry und schreibt das
 Ergebnis nach `data/source-status.json` (von `quellen.html` per `fetch()` geladen). Zwei Methoden:
-- `ckan` – fragt die CKAN-API von opendata.muenchen.de ab. Nutzt bei Geoportal-Datensätzen (Parkseiten,
-  Parklizenzgebiete-Geodaten) bevorzugt das Extra-Feld `GeoPortal Last Modified Date` (echtes
-  Geodaten-Änderungsdatum), sonst den jüngsten Resource-Zeitstempel. CKANs `metadata_modified` wird bewusst
-  nicht verwendet: Geoportal-Datensätze werden täglich neu geharvestet (neue Resource-IDs je Lauf), auch ohne
-  echte Datenänderung – laut `activity_diff`-Vergleich reines Harvest-Rauschen.
+- `ckan` – fragt die CKAN-API von opendata.muenchen.de ab. Bei Quellen mit `"compare": "csv"` in der Registry
+  (Parkseiten, Parklizenzgebiete-Geodaten: unsere CSV ist eine 1:1-Kopie der Portal-CSV) wird die Portal-CSV
+  geladen und **inhaltlich** mit der lokalen Datei verglichen: Prüfsumme über die sortierten Zeilen ohne die
+  FID-Spalte (die vergibt der Geoserver bei jedem Export neu). `changed` heißt dann: Portal weicht von unserer
+  Kopie ab. Grund: Die Portal-Zeitstempel springen dort jede Woche (Harvest-Rauschen, auch ohne Datenänderung),
+  und das früher genutzte Extra-Feld `GeoPortal Last Modified Date` gibt es seit Herbst 2026 nicht mehr – das
+  hatte ab Oktober 2026 jede Woche zwei Fehlalarm-Issues erzeugt. Alle anderen `ckan`-Quellen (aufbereitete
+  Auszüge) vergleichen weiter den jüngsten Resource-Zeitstempel mit dem letzten Lauf.
 - `heuristic` – ohne Live-API: vergleicht Git-Datum der letzten lokalen Änderung mit dem bekannten Turnus, markiert überfällige Quellen.
 
 **Automatischer Wochen-Check:** `cron/check_sources.php` ist der serverseitige Port von `scripts/check_sources.py`
@@ -202,7 +205,8 @@ Zweistufiges Verhalten:
    direkt nach `main` committet. Das ist rein informativ (nur die Ampel auf `quellen.html`), daher unkritisch für
    einen Auto-Commit ohne Freigabe.
 2. Erkennt eine `ckan`-Quelle eine echte Änderung gegenüber dem letzten bekannten Stand, wird zusätzlich ein
-   **GitHub Issue** angelegt ("Quelle geändert: …", alter/neuer Wert). Es wird bewusst **kein** Pull Request mit
+   **GitHub Issue** angelegt ("Quelle geändert: …"). Bei `"compare": "csv"`-Quellen nur einmal je neuem Portal-Stand
+   (gemerkt als `portal_hash` in `source-status.json`), nicht jede Woche erneut, solange die CSV noch nicht aktualisiert ist. Es wird bewusst **kein** Pull Request mit
    automatisch berechneten CSV-Werten erzeugt – die Umrechnung Portal-Rohdaten → lokales Jahresformat ist pro
    Quelle unterschiedlich (siehe Feldabgleich-Notizen in `data/source-registry.json`, z. B. bei `unfaelle`), und
    fehlerhaft generierte Zahlen sollen nicht ungeprüft in die Diagramme wandern. Die eigentliche CSV-Aktualisierung

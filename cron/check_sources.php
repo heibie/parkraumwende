@@ -11,9 +11,9 @@
  *   1. data/source-status.json wird bei JEDEM Lauf neu berechnet und automatisch direkt
  *      nach main committet (rein informative Ampel auf quellen.html, ändert keine
  *      Chart-Daten, daher unkritisch für Auto-Commit).
- *   2. Erkennt der Check bei einer "ckan"-Quelle eine echte Änderung gegenüber dem letzten
- *      bekannten Stand, wird zusätzlich ein GitHub Issue angelegt ("Quelle X hat sich
- *      geändert: alt -> neu"). Es wird NICHT versucht, die betroffene CSV automatisch neu
+ *   2. Weichen die Daten einer "ckan"-Quelle im Portal inhaltlich von unserer lokalen Kopie
+ *      ab (Prüfsumme über die CSV, siehe check_ckan), wird ein GitHub Issue angelegt –
+ *      einmal pro neuem Portal-Stand, nicht jede Woche. Es wird NICHT versucht, die betroffene CSV automatisch neu
  *      zu berechnen - die Umrechnung Portal-Rohdaten -> unser Jahresformat ist pro Quelle
  *      unterschiedlich (siehe scripts/check_sources.py bzw. README), und falsch generierte
  *      Werte sollen nicht ungeprüft in die Diagramme wandern. Die CSV-Aktualisierung bleibt
@@ -67,8 +67,8 @@ try {
             if ($method === 'cron') {
                 $result = ['status' => 'ok', 'detail' => $src['check']['note'] ?? ''];
             } elseif ($method === 'ckan') {
-                $result = check_ckan($src['check']['dataset'], $prev);
-                if ($result['status'] === 'changed') {
+                $result = check_ckan($src, $prev);
+                if (!empty($result['notify'])) {
                     $changed[] = ['id' => $id, 'title' => $src['title'], 'result' => $result, 'prev' => $prev];
                 }
             } elseif ($method === 'heuristic') {
@@ -77,6 +77,7 @@ try {
                 $result = ['status' => 'unknown', 'detail' => "Unbekannte Prüfmethode: {$method}"];
             }
 
+            unset($result['notify']);
             $result['method']        = $method;
             $result['checked_at']    = $now;
             $result['local_updated'] = $result['local_updated'] ?? ($prev['local_updated'] ?? null);
@@ -153,19 +154,117 @@ function normalize_json(string $json): ?string
 
 function issue_body(array $c): string
 {
-    $r   = $c['result'];
+    $r = $c['result'];
+    $tail = "Bitte die betroffene CSV bei Bedarf aktualisieren (siehe README, Abschnitt \"CSV-Daten aktualisieren\") "
+          . "und dieses Issue danach schließen.\n\n"
+          . "_Automatisch erstellt von `cron/check_sources.php`._";
+    if (isset($r['portal_hash'])) {
+        return "Automatischer Wochen-Check: Die Daten der Quelle **{$c['title']}** im Open-Data-Portal "
+             . "weichen inhaltlich von unserer lokalen Kopie ab.\n\n"
+             . "- Portal: {$r['portal_rows']} Zeilen\n"
+             . "- Lokal: {$r['local_rows']} Zeilen\n\n"
+             . "Verglichen wird die CSV-Ressource ohne die FID-Spalte (Prüfsumme über die sortierten Zeilen). "
+             . "Ein neues Issue kommt erst, wenn sich der Portal-Stand wieder ändert.\n\n" . $tail;
+    }
     $old = $c['prev']['source_modified'] ?? '(unbekannt, erster Check)';
     $new = $r['source_modified'] ?? '(unbekannt)';
     return "Automatischer Wochen-Check hat eine Änderung an der Quelle **{$c['title']}** erkannt.\n\n"
          . "- Zuletzt bekannt: `{$old}`\n"
          . "- Jetzt laut Portal: `{$new}`\n\n"
-         . "Bitte in der [Quellen-Übersicht](https://data.parkraumwende.de/quellen.html) gegenprüfen "
-         . "und die betroffene CSV bei Bedarf manuell aktualisieren (siehe README, Abschnitt "
-         . "\"CSV-Daten aktualisieren\"). Dieses Issue danach schließen.\n\n"
-         . "_Automatisch erstellt von `cron/check_sources.php`._";
+         . "Bitte in der [Quellen-Übersicht](https://data.parkraumwende.de/quellen.html) gegenprüfen. " . $tail;
 }
 
-function check_ckan(string $dataset, array $prev): array
+/**
+ * Normalisierte Prüfsumme einer Geoportal-CSV: erste Spalte (FID, wird vom Geoserver bei
+ * jedem Export neu vergeben) weg, Zeilen sortiert. So zählen nur echte Inhaltsänderungen.
+ */
+function csv_content_hash(string $csv): array
+{
+    $lines = preg_split('/\r?\n/', trim($csv));
+    $rows  = [];
+    foreach ($lines as $i => $line) {
+        if ($i === 0 || $line === '') {
+            continue; // Kopfzeile
+        }
+        $pos    = strpos($line, ',');
+        $rows[] = $pos === false ? $line : substr($line, $pos + 1);
+    }
+    sort($rows, SORT_STRING);
+    return ['hash' => sha1(implode("\n", $rows)), 'rows' => count($rows)];
+}
+
+/**
+ * CKAN-Quelle prüfen. Mit "compare": "csv" in der Registry (nur Quellen, deren lokale CSV
+ * eine 1:1-Kopie der Portal-CSV ist: Parkseiten, Parklizenzgebiete-Geodaten) per
+ * Inhaltsvergleich, sonst über den Zeitstempel (check_ckan_stamp). Die Zeitstempel im Portal taugen nicht: CKAN harvestet die
+ * Geoportal-Datensätze jede Woche neu (neue Zeitstempel ohne Datenänderung), und das Feld
+ * "GeoPortal Last Modified Date" gibt es seit Herbst 2026 nicht mehr. Deshalb wird die
+ * CSV-Ressource aus dem Portal geladen und inhaltlich mit unserer lokalen Kopie
+ * (erste Datei unter "files" in der Registry) verglichen.
+ *
+ * status "changed" = Portal weicht von unserer Kopie ab. Ein Issue gibt es nur, wenn sich
+ * der Portal-Stand seit dem letzten Lauf geändert hat (portal_hash), nicht jede Woche neu.
+ */
+function check_ckan(array $src, array $prev): array
+{
+    $dataset = $src['check']['dataset'];
+    if (($src['check']['compare'] ?? '') !== 'csv') {
+        return check_ckan_stamp($dataset, $prev);
+    }
+    $url = 'https://opendata.muenchen.de/api/3/action/package_show?id=' . urlencode($dataset);
+    $ctx = stream_context_create([
+        'http' => ['timeout' => 60, 'header' => "User-Agent: parkraumwende-source-check\r\n"],
+    ]);
+    $raw = @file_get_contents($url, false, $ctx);
+    if ($raw === false) {
+        return ['status' => 'unknown', 'detail' => 'CKAN-Abruf fehlgeschlagen (keine Antwort).'];
+    }
+    $data = json_decode($raw, true);
+    if (!($data['success'] ?? false)) {
+        $msg = $data['error']['message'] ?? 'unbekannter Fehler';
+        return ['status' => 'unknown', 'detail' => "CKAN-Abruf fehlgeschlagen: {$msg}"];
+    }
+    $result = $data['result'];
+
+    $csvUrl = null;
+    foreach ($result['resources'] ?? [] as $res) {
+        if (strtoupper($res['format'] ?? '') === 'CSV') {
+            $csvUrl = $res['url'];
+            break;
+        }
+    }
+    $localFile = isset($src['files'][0]) ? __DIR__ . '/../' . $src['files'][0] : null;
+    if (!$csvUrl || !$localFile || !is_file($localFile)) {
+        return ['status' => 'unknown', 'detail' => 'Kein CSV im Portal oder keine lokale Datei zum Vergleichen.'];
+    }
+
+    $portalCsv = @file_get_contents($csvUrl, false, $ctx);
+    if ($portalCsv === false || $portalCsv === '') {
+        return ['status' => 'unknown', 'detail' => 'CSV-Download aus dem Geoportal fehlgeschlagen.'];
+    }
+    $portal = csv_content_hash($portalCsv);
+    $local  = csv_content_hash(file_get_contents($localFile));
+    unset($portalCsv);
+
+    $differs    = $portal['hash'] !== $local['hash'];
+    $prevPortal = $prev['portal_hash'] ?? null;
+
+    return [
+        'status'       => $differs ? 'changed' : 'ok',
+        'portal_hash'  => $portal['hash'],
+        'portal_rows'  => $portal['rows'],
+        'local_rows'   => $local['rows'],
+        'notify'       => $differs && $prevPortal !== $portal['hash'],
+        'detail'       => $differs
+            ? "Portal-Daten weichen von unserer Kopie ab ({$portal['rows']} statt {$local['rows']} Zeilen)."
+            : "Portal-Daten inhaltlich identisch mit unserer Kopie ({$local['rows']} Zeilen).",
+    ];
+}
+
+/**
+ * Zeitstempel-Check für CKAN-Quellen, deren lokale CSV aufbereitet ist (kein 1:1-Vergleich).
+ */
+function check_ckan_stamp(string $dataset, array $prev): array
 {
     $url = 'https://opendata.muenchen.de/api/3/action/package_show?id=' . urlencode($dataset);
     $ctx = stream_context_create([
@@ -180,38 +279,22 @@ function check_ckan(string $dataset, array $prev): array
         $msg = $data['error']['message'] ?? 'unbekannter Fehler';
         return ['status' => 'unknown', 'detail' => "CKAN-Abruf fehlgeschlagen: {$msg}"];
     }
-    $result = $data['result'];
-    $extras = [];
-    foreach ($result['extras'] ?? [] as $e) {
-        $extras[$e['key']] = $e['value'];
+    $stamps = [];
+    foreach ($data['result']['resources'] ?? [] as $res) {
+        $stamps[] = $res['last_modified'] ?? $res['created'] ?? null;
     }
-
-    // "GeoPortal Last Modified Date" (nur bei Geoportal-Datensätzen) ist das echte
-    // Änderungsdatum der Geodaten. CKANs eigenes metadata_modified/resource.last_modified
-    // ist bei diesen Datensätzen unbrauchbar - tägliches Neu-Harvesting mit neuen
-    // Resource-IDs, auch ohne echte Datenänderung.
-    if (isset($extras['GeoPortal Last Modified Date'])) {
-        $sourceModified = $extras['GeoPortal Last Modified Date'];
-        $field          = 'GeoPortal Last Modified Date';
-    } else {
-        $stamps = [];
-        foreach ($result['resources'] ?? [] as $res) {
-            $stamps[] = $res['last_modified'] ?? $res['created'] ?? null;
-        }
-        $stamps         = array_values(array_filter($stamps));
-        $sourceModified = $stamps ? max($stamps) : ($result['metadata_modified'] ?? null);
-        $field          = 'resource last_modified/created';
-    }
-
-    $prevModified = $prev['source_modified'] ?? null;
-    $isChanged    = $prevModified !== null && $prevModified !== $sourceModified;
+    $stamps         = array_values(array_filter($stamps));
+    $sourceModified = $stamps ? max($stamps) : ($data['result']['metadata_modified'] ?? null);
+    $prevModified   = $prev['source_modified'] ?? null;
+    $isChanged      = $prevModified !== null && $prevModified !== $sourceModified;
 
     return [
         'status'          => $isChanged ? 'changed' : 'ok',
         'source_modified' => $sourceModified,
+        'notify'          => $isChanged,
         'detail'          => $isChanged
-            ? "Quelle wurde seit letzter Prüfung aktualisiert (laut {$field})."
-            : "Laut Portal zuletzt geändert am {$sourceModified} ({$field}), keine Änderung seit letzter Prüfung.",
+            ? 'Quelle wurde seit letzter Prüfung aktualisiert (laut resource last_modified/created).'
+            : "Laut Portal zuletzt geändert am {$sourceModified}, keine Änderung seit letzter Prüfung.",
     ];
 }
 

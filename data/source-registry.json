@@ -54,7 +54,7 @@
           ],
           "original_source": { "label": "OpenData Portal LHM", "href": "https://opendata.muenchen.de/dataset/opendata_ruhver_parkseiten_line" },
           "turnus": "laufend (OpenData-Portal, WFS)",
-          "check": { "method": "ckan", "dataset": "opendata_ruhver_parkseiten_line" }
+          "check": { "method": "ckan", "dataset": "opendata_ruhver_parkseiten_line", "compare": "csv" }
         },
         {
           "id": "parklizenzgebiete-geo",
@@ -65,7 +65,7 @@
           ],
           "original_source": { "label": "OpenData Portal LHM", "href": "https://opendata.muenchen.de/dataset/opendata_ruhver_prm_gebiete_poly" },
           "turnus": "laufend (OpenData-Portal, WFS)",
-          "check": { "method": "ckan", "dataset": "opendata_ruhver_prm_gebiete_poly" }
+          "check": { "method": "ckan", "dataset": "opendata_ruhver_prm_gebiete_poly", "compare": "csv" }
         },
         {
           "id": "parklizenzgebiete",

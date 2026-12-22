@@ -1,8 +1,8 @@
 {
-    "timestamp": "2026-12-22 13:02:01",
-    "frei_gesamt": 594,
-    "belegt_gesamt": 3165,
-    "kap_gesamt": 3759,
+    "timestamp": "2026-12-22 14:02:01",
+    "frei_gesamt": 551,
+    "belegt_gesamt": 3198,
+    "kap_gesamt": 3749,
     "parkhaeuser": [
         {
             "sn": "106501",
@@ -16,7 +16,7 @@
             "sn": "106504",
             "ph": "P18",
             "parkhaus": "City-Parkhaus am Färbergraben",
-            "frei": 41,
+            "frei": 44,
             "kap": 350,
             "aktiv": true
         },
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 1,
+            "frei": 8,
             "kap": 403,
             "aktiv": true
         },
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 6,
+            "frei": 2,
             "kap": 193,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 248,
+            "frei": 245,
             "kap": 526,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 111,
+            "frei": 98,
             "kap": 245,
             "aktiv": true
         },
@@ -161,7 +161,7 @@
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
             "frei": 0,
-            "kap": 409,
+            "kap": 399,
             "aktiv": true
         },
         {
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 40,
+            "frei": 30,
             "kap": 102,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 24,
+            "frei": 1,
             "kap": 294,
             "aktiv": true
         },

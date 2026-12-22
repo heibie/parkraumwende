@@ -436,6 +436,8 @@
       z-index: 599;
     }
     .sheet-backdrop.show { display: block; }
+    /* Schließen-Knopf der mobilen Filter-Sheets (Desktop: ausgeblendet) */
+    .sheet-close { display: none; }
     .add-mode-banner {
       position: absolute;
       top: 12px; left: 50%;
@@ -979,6 +981,16 @@
         margin: 10px auto 2px;
       }
       .filter-sidebar.sheet-open { transform: translateY(0); }
+      .filter-sidebar .sheet-close,
+      .ps-filter-sidebar .sheet-close {
+        display: flex; align-items: center; justify-content: center;
+        position: sticky; top: 8px; z-index: 2;
+        float: right; margin: 8px 10px -44px auto;
+        width: 36px; height: 36px; border-radius: 50%;
+        border: 1px solid var(--border); background: var(--bg, #fff); color: var(--text);
+        font-size: 16px; line-height: 1; cursor: pointer;
+        box-shadow: 0 1px 4px rgba(0,0,0,.12);
+      }
 
       /* Detail-Panel → Bottom Sheet */
       .detail-panel,
@@ -1531,6 +1543,7 @@
   <div class="uebersicht-layout" id="uebersicht-layout">
 
     <div class="filter-sidebar" id="filter-sidebar">
+      <button class="sheet-close" type="button" aria-label="Filter schließen" onclick="toggleFilterSheet(false)">✕</button>
       <div class="filter-top">
         <div class="filter-mitmachen-heading">Mitmachen!</div>
         <button class="btn-submit" onclick="openModal()">+ Eintrag einreichen</button>
@@ -1652,6 +1665,7 @@
     </div>
     <div class="parkseiten-body" id="parkseiten-body">
       <div class="ps-filter-sidebar" id="ps-filter-sidebar">
+        <button class="sheet-close" type="button" aria-label="Filter schließen" onclick="togglePsFilterSheet(false)">✕</button>
         <div class="ps-filter-top">
           <div class="ps-filter-count" id="ps-filter-count"><strong>–</strong> Stellplätze</div>
           <div class="ps-filter-btns">

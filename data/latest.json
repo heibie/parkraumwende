@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-25 02:02:01",
-    "frei_gesamt": 2875,
-    "belegt_gesamt": 984,
+    "timestamp": "2026-12-25 03:02:01",
+    "frei_gesamt": 2877,
+    "belegt_gesamt": 982,
     "kap_gesamt": 3859,
     "parkhaeuser": [
         {
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 242,
+            "frei": 244,
             "kap": 526,
             "aktiv": true
         },

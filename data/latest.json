@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-25 04:02:01",
+    "timestamp": "2026-12-25 05:02:01",
     "frei_gesamt": 2882,
     "belegt_gesamt": 977,
     "kap_gesamt": 3859,
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 244,
+            "frei": 243,
             "kap": 526,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 399,
+            "frei": 400,
             "kap": 433,
             "aktiv": true
         },

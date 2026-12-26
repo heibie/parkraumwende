@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-26 01:02:01",
-    "frei_gesamt": 2850,
-    "belegt_gesamt": 1019,
+    "timestamp": "2026-12-26 02:02:01",
+    "frei_gesamt": 2864,
+    "belegt_gesamt": 1005,
     "kap_gesamt": 3869,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 371,
+            "frei": 372,
             "kap": 377,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 283,
+            "frei": 285,
             "kap": 357,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 270,
+            "frei": 271,
             "kap": 526,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 394,
+            "frei": 395,
             "kap": 433,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 80,
+            "frei": 89,
             "kap": 102,
             "aktiv": true
         },

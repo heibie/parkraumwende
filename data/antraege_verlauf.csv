@@ -1381,6 +1381,8 @@ antrag_id,datum,art,text,url
 173,2026-12-16,sitzung,Vollversammlung – Sitzungsvorlage 26-32 / V 01834,https://risi.muenchen.de/risi/sitzungsvorlage/detail/10052996
 174,2026-12-17,gestellt,StR-Antrag,
 174,2026-12-17,status,Neuer Status: Registriert (vorher: Gestellt),
+174,2026-12-21,status,Neuer Status: Zugeleitet (vorher: Registriert),
+174,2026-12-21,status,Neuer Status: In Bearbeitung (vorher: Zugeleitet),
 175,2026-12-09,gestellt,BA-Antrag,
 175,2026-12-14,status,Neuer Status: Registriert (vorher: Gestellt),
 175,2026-12-14,status,Neuer Status: Zugeleitet (vorher: Registriert),

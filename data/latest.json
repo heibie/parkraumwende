@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-26 02:02:01",
-    "frei_gesamt": 2864,
-    "belegt_gesamt": 1005,
+    "timestamp": "2026-12-26 03:02:01",
+    "frei_gesamt": 2867,
+    "belegt_gesamt": 1002,
     "kap_gesamt": 3869,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 285,
+            "frei": 287,
             "kap": 357,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 342,
+            "frei": 343,
             "kap": 389,
             "aktiv": true
         },

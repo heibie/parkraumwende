@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-27 07:02:01",
-    "frei_gesamt": 3142,
-    "belegt_gesamt": 735,
+    "timestamp": "2026-12-27 08:02:01",
+    "frei_gesamt": 3130,
+    "belegt_gesamt": 747,
     "kap_gesamt": 3877,
     "parkhaeuser": [
         {
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 172,
+            "frei": 174,
             "kap": 193,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 270,
+            "frei": 256,
             "kap": 526,
             "aktiv": true
         },
@@ -144,7 +144,7 @@
             "sn": "301277",
             "ph": "P2",
             "parkhaus": "Parkhaus Elisenhof",
-            "frei": 132,
+            "frei": 131,
             "kap": 245,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 346,
+            "frei": 347,
             "kap": 389,
             "aktiv": true
         },

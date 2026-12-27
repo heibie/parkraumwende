@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-27 04:02:01",
-    "frei_gesamt": 3136,
-    "belegt_gesamt": 741,
+    "timestamp": "2026-12-27 05:02:01",
+    "frei_gesamt": 3139,
+    "belegt_gesamt": 738,
     "kap_gesamt": 3877,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 279,
+            "frei": 281,
             "kap": 357,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 76,
+            "frei": 77,
             "kap": 102,
             "aktiv": true
         },

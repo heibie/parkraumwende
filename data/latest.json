@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-28 05:02:00",
-    "frei_gesamt": 3013,
-    "belegt_gesamt": 846,
+    "timestamp": "2026-12-28 06:02:01",
+    "frei_gesamt": 3008,
+    "belegt_gesamt": 851,
     "kap_gesamt": 3859,
     "parkhaeuser": [
         {
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 345,
+            "frei": 343,
             "kap": 393,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 287,
+            "frei": 286,
             "kap": 357,
             "aktiv": true
         },
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 227,
+            "frei": 225,
             "kap": 526,
             "aktiv": true
         },

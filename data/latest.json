@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-28 02:02:02",
-    "frei_gesamt": 3011,
-    "belegt_gesamt": 848,
+    "timestamp": "2026-12-28 03:02:01",
+    "frei_gesamt": 3013,
+    "belegt_gesamt": 846,
     "kap_gesamt": 3859,
     "parkhaeuser": [
         {
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 226,
+            "frei": 227,
             "kap": 526,
             "aktiv": true
         },
@@ -184,7 +184,7 @@
             "sn": "401062",
             "ph": "P3",
             "parkhaus": "Parkhaus am Salvatorplatz",
-            "frei": 343,
+            "frei": 344,
             "kap": 389,
             "aktiv": true
         },

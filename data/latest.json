@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-29 04:02:01",
-    "frei_gesamt": 2613,
-    "belegt_gesamt": 1086,
+    "timestamp": "2026-12-29 05:02:01",
+    "frei_gesamt": 2612,
+    "belegt_gesamt": 1087,
     "kap_gesamt": 3699,
     "parkhaeuser": [
         {
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 322,
+            "frei": 321,
             "kap": 357,
             "aktiv": true
         },

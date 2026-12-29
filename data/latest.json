@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-29 03:02:02",
-    "frei_gesamt": 2611,
-    "belegt_gesamt": 1088,
+    "timestamp": "2026-12-29 04:02:01",
+    "frei_gesamt": 2613,
+    "belegt_gesamt": 1086,
     "kap_gesamt": 3699,
     "parkhaeuser": [
         {
@@ -96,7 +96,7 @@
             "sn": "301234",
             "ph": "P8",
             "parkhaus": "Pschorr-Garage",
-            "frei": 146,
+            "frei": 147,
             "kap": 193,
             "aktiv": true
         },
@@ -160,7 +160,7 @@
             "sn": "401010",
             "ph": "P15",
             "parkhaus": "Parkhaus am Hofbräuhaus",
-            "frei": 325,
+            "frei": 326,
             "kap": 373,
             "aktiv": true
         },

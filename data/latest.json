@@ -1,7 +1,7 @@
 {
-    "timestamp": "2026-12-30 02:02:01",
-    "frei_gesamt": 2584,
-    "belegt_gesamt": 1115,
+    "timestamp": "2026-12-30 03:02:01",
+    "frei_gesamt": 2586,
+    "belegt_gesamt": 1113,
     "kap_gesamt": 3699,
     "parkhaeuser": [
         {
@@ -40,7 +40,7 @@
             "sn": "106507",
             "ph": "P17",
             "parkhaus": "Tiefgarage vor der Oper",
-            "frei": 350,
+            "frei": 351,
             "kap": 377,
             "aktiv": true
         },
@@ -88,7 +88,7 @@
             "sn": "301220",
             "ph": "P9",
             "parkhaus": "Tiefgarage Karstadt Oberpollinger",
-            "frei": 318,
+            "frei": 319,
             "kap": 357,
             "aktiv": true
         },
@@ -168,7 +168,7 @@
             "sn": "401055",
             "ph": "P6",
             "parkhaus": "Parkhaus Schrannenhalle",
-            "frei": 131,
+            "frei": 132,
             "kap": 147,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 72,
+            "frei": 71,
             "kap": 102,
             "aktiv": true
         },

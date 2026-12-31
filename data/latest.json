@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31 04:02:01",
+    "timestamp": "2026-12-31 05:02:02",
     "frei_gesamt": 2646,
     "belegt_gesamt": 1056,
     "kap_gesamt": 3702,
@@ -80,7 +80,7 @@
             "sn": "106524",
             "ph": "P14",
             "parkhaus": "Parkhaus Oberanger",
-            "frei": 354,
+            "frei": 355,
             "kap": 396,
             "aktiv": true
         },
@@ -168,7 +168,7 @@
             "sn": "401055",
             "ph": "P6",
             "parkhaus": "Parkhaus Schrannenhalle",
-            "frei": 140,
+            "frei": 139,
             "kap": 147,
             "aktiv": true
         },

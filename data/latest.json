@@ -1,7 +1,7 @@
 {
-    "timestamp": "2027-01-02 02:02:00",
-    "frei_gesamt": 2738,
-    "belegt_gesamt": 1001,
+    "timestamp": "2027-01-02 03:02:01",
+    "frei_gesamt": 2741,
+    "belegt_gesamt": 998,
     "kap_gesamt": 3739,
     "parkhaeuser": [
         {
@@ -120,7 +120,7 @@
             "sn": "301270",
             "ph": "P1",
             "parkhaus": "Parkhaus Marsstr. 11",
-            "frei": 184,
+            "frei": 185,
             "kap": 526,
             "aktiv": true
         },
@@ -176,7 +176,7 @@
             "sn": "401060",
             "ph": "P16",
             "parkhaus": "Königshof-Parking",
-            "frei": 73,
+            "frei": 75,
             "kap": 102,
             "aktiv": true
         },

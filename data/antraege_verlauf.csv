@@ -983,6 +983,8 @@ antrag_id,datum,art,text,url
 104,2026-04-08,status,Neue Bearbeitungsart: Beschluss (vorher: keine),
 104,2026-04-08,status,Neuer Status: Sitzungsvorlage (vorher: In Bearbeitung),
 104,2026-04-28,sitzung,BA 12 - Vollgremium – Sitzungsvorlage 20-26 / V 19709,https://risi.muenchen.de/risi/sitzungsvorlage/detail/9647252
+104,2026-12-30,status,Neuer Status: Zugeleitet (vorher: Sitzungsvorlage),
+104,2026-12-30,status,Neue Bearbeitungsart: nicht einverstanden (vorher: Beschluss),
 105,2025-09-30,gestellt,BA-Antrag,
 105,2025-10-08,status,Neuer Status: Registriert (vorher: Gestellt),
 105,2025-10-08,status,Neuer Status: Zugeleitet (vorher: Registriert),
